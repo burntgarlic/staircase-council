@@ -1,0 +1,21 @@
+{
+  "name": "staircase-council",
+  "version": "1.0.0",
+  "description": "Multi-agent AI advisory system for Staircase Property Group",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "council": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.0",
+    "picocolors": "^1.1.0"
+  }
+}
